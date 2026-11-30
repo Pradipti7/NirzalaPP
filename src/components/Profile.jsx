@@ -15,13 +15,7 @@ export default function Profile() {
     <Sheet title="Profile" id="profile">
       <Reveal className="max-w-3xl border-l-4 border-flag/60 pl-6 sm:pl-8">
         <p className="mt-4 text-base sm:text-lg leading-relaxed text-blueprint-graphite/90">
-          During my internship, I gained practical exposure to construction
-          workflows—reviewing drawings against site conditions, assisting with
-          level marking, and maintaining project documentation. This experience
-          strengthened my ability to bridge design intent with on-site reality.
-          I am confident in using AutoCAD and related engineering tools, and I
-          approach unfamiliar tasks with a willingness to learn and adapt to
-          organisational standards.
+       I am a Civil Engineering graduate and NEC-registered engineer with a strong foundation in infrastructure engineering, technical design, and surveying. My academic and practical experience spans hydropower project planning, bridge construction, and civil engineering fieldwork. Proficient in AutoCAD, Civil 3D, and other engineering tools, I am interested in applying technical knowledge to practical engineering challenges while continuously developing my skills in design, analysis, and project delivery.
         </p>
       </Reveal>
 

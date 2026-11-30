@@ -1,5 +1,6 @@
 import Sheet from "./Sheet.jsx";
 import Reveal from "./Reveal.jsx";
+import CertificatePreview from "./CertificatePreview.jsx";
 import { Seal } from "./Icons.jsx";
 
 const certs = [
@@ -10,18 +11,25 @@ const certs = [
   {
     title: "Revit Building Information Modeling Software",
     org: "Khwopa Engineering College",
+    img: "/certificates/revit.jpg",
   },
   {
     title: "AutoCAD and Municipal Drawing",
     org: "NextStep InfoTech Training Center Pvt. Ltd.",
+    img: "/certificates/autocad.jpg",
   },
   {
     title: "Introductory Course on GIS Software",
     org: "Khwopa Engineering College",
+    img: "/certificates/gis.jpg",
   },
   {
     title: "Design and Estimation of Road using SW Road V2",
     org: "Nepal Engineering Academy and Consult Pvt. Ltd.",
+  },
+  {
+    title: "SWAT Based Hydrological Modeling in GIS using Manual & SWAT CUP Approach",
+    org: "PNe Door Solution Pvt. Ltd.",
   },
 ];
 
@@ -34,16 +42,18 @@ export default function Certifications() {
     >
       <div className="grid sm:grid-cols-2 gap-6">
         {certs.map((c, i) => (
-          <Reveal key={c.title} delay={(i % 2) * 100}>
-            <div className="flex gap-4 items-center border border-blueprint-hairline bg-blueprint-panel p-5 hover:border-blueprint-line/50 transition-all duration-300 hover:scale-[1.02]">
-              <Seal className="w-10 h-10 text-blueprint-line shrink-0" />
-              <div>
-                <h3 className="font-display font-semibold text-blueprint-ink leading-snug">
-                  {c.title}
-                </h3>
-                <p className="text-sm text-blueprint-steel mt-0.5">{c.org}</p>
+          <Reveal key={c.title} delay={(i % 2) * 100} className="relative hover:z-50 focus-within:z-50">
+            <CertificatePreview img={c.img} alt={`${c.title} certificate`} label={c.img ? "Certificate preview" : ""}>
+              <div className="flex gap-4 items-center border border-blueprint-hairline bg-blueprint-panel p-5 hover:border-blueprint-line/50 transition-all duration-300 hover:scale-[1.02]">
+                <Seal className="w-10 h-10 text-blueprint-line shrink-0" />
+                <div>
+                  <h3 className="font-display font-semibold text-blueprint-ink leading-snug">
+                    {c.title}
+                  </h3>
+                  <p className="text-sm text-blueprint-steel mt-0.5">{c.org}</p>
+                </div>
               </div>
-            </div>
+            </CertificatePreview>
           </Reveal>
         ))}
       </div>
