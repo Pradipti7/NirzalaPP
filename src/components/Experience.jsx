@@ -1,5 +1,6 @@
 import Sheet from "./Sheet.jsx";
 import Reveal from "./Reveal.jsx";
+import CertificatePreview from "./CertificatePreview.jsx";
 import { SurveyPin } from "./Icons.jsx";
 
 const roles = [
@@ -19,6 +20,7 @@ const roles = [
     title: "Civil Engineering Intern",
     org: "Road Division Office",
     place: "Bhaktapur",
+    img: "/certificates/internship.jpg",
     period: "Mar 2025 – May 2025",
     points: [
       "Gained hands-on experience in construction site management.",
@@ -50,7 +52,8 @@ export default function Experience() {
     <Sheet title="Experience" id="experience">
       <div className="space-y-12">
         {roles.map((r, i) => (
-          <Reveal key={r.title} delay={i * 120}>
+          <Reveal key={r.title} delay={i * 120} className={`relative ${r.img ? "hover:z-50 focus-within:z-50" : ""}`}>
+            <CertificatePreview img={r.img} alt={`${r.title} certificate`} label={r.img ? "Certificate preview" : ""}>
             <div className="relative border border-blueprint-hairline bg-blueprint-panel hover:border-blueprint-line/50 transition-all duration-300 hover:scale-[1.02]">
               <CornerTicks />
               <div className="flex flex-wrap items-start justify-between gap-3 px-5 sm:px-6 py-4 border-b border-blueprint-hairline">
@@ -78,8 +81,9 @@ export default function Experience() {
                   {p}
                 </li>
               ))}
-            </ul>
+              </ul>
             </div>
+            </CertificatePreview>
           </Reveal>
         ))}
       </div>
