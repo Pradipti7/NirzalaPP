@@ -17,13 +17,13 @@ export default function App() {
       <Nav />
       <Hero />
       <main>
-        <Profile />
-        <Education />
-        <Skills />
-        <Experience />
+        <Profile className="bg-blueprint-paper" />
+        <Education className="bg-blueprint-panel" />
+        <Skills className="bg-blueprint-paper" />
+        <Experience className="bg-blueprint-panel" />
         <Projects />
-        <Achievements />
-        <Certifications />
+        <Achievements className="bg-blueprint-panel" />
+        <Certifications className="bg-blueprint-paper" />
       </main>
       <Footer />
     </div>

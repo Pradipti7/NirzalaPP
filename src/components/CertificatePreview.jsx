@@ -65,7 +65,7 @@ export default function CertificatePreview({ img, alt, label, className = "", ch
                   setFull(true);
                 }
               }}
-              className={`absolute left-1/2 top-1/2 z-20 w-[min(26rem,82vw)] cursor-zoom-in border border-blueprint-line/70 bg-blueprint-panel p-3 shadow-[10px_10px_0_0_rgba(22,50,79,0.3)] transition-[opacity,transform] duration-700 delay-100 ease-[cubic-bezier(0.65,0,0.35,1)] [backface-visibility:hidden] sm:p-4 ${backClass}`}
+              className={`absolute left-1/2 top-1/2 z-20 w-[min(26rem,82vw)] cursor-zoom-in border border-blueprint-line/70 bg-blueprint-panel p-3 shadow-draft transition-[opacity,transform] duration-700 delay-100 ease-[cubic-bezier(0.65,0,0.35,1)] [backface-visibility:hidden] sm:p-4 ${backClass}`}
             >
               <img
                 src={img}
@@ -91,7 +91,7 @@ export default function CertificatePreview({ img, alt, label, className = "", ch
               role="dialog"
               aria-modal="true"
               aria-label={alt}
-              className="animate-modal-in max-h-full w-[min(64rem,94vw)] border border-blueprint-line/70 bg-blueprint-panel p-3 shadow-[14px_14px_0_0_rgba(0,0,0,0.35)] sm:p-4"
+              className="animate-modal-in max-h-full w-[min(64rem,94vw)] border border-blueprint-line/70 bg-blueprint-panel p-3 shadow-draft-hover sm:p-4"
               onClick={(e) => e.stopPropagation()}
             >
               <img
@@ -106,7 +106,7 @@ export default function CertificatePreview({ img, alt, label, className = "", ch
                 <button
                   type="button"
                   onClick={() => setFull(false)}
-                  className="font-mono text-[11px] uppercase tracking-[0.2em] text-blueprint-line hover:text-flag"
+                  className="font-mono text-[11px] uppercase tracking-[0.2em] text-blueprint-line hover:text-flag-dark"
                 >
                   Close (Esc)
                 </button>

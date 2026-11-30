@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
-export default function useInView({ once = false, margin = "-64px 0px" } = {}) {
+export default function useInView({ once = true, margin = "-64px 0px" } = {}) {
   const ref = useRef(null);
   const [inView, setInView] = useState(false);
 

@@ -40,24 +40,25 @@ const certs = [
   },
 ];
 
-export default function Certifications() {
+export default function Certifications({ className = "" }) {
   return (
     <Sheet
       title="Certifications & training"
       kicker=""
       id="certifications"
+      className={className}
     >
       <div className="grid sm:grid-cols-2 gap-6">
         {certs.map((c, i) => (
           <Reveal key={c.title} delay={(i % 2) * 100} className="relative hover:z-50 focus-within:z-50">
             <CertificatePreview img={c.img} alt={`${c.title} certificate`} label={c.img ? "Certificate preview" : ""}>
-              <div className="flex gap-4 items-center border border-blueprint-hairline bg-blueprint-panel p-5 hover:border-blueprint-line/50 transition-all duration-300 hover:scale-[1.02]">
+              <div className="surface flex gap-4 items-center p-5 transition-transform duration-300 hover:border-blueprint-line/50 hover:scale-[1.02]">
                 <Seal className="w-10 h-10 text-blueprint-line shrink-0" />
                 <div>
                   <h3 className="font-display font-semibold text-blueprint-ink leading-snug">
                     {c.title}
                   </h3>
-                  <p className="text-sm text-blueprint-steel mt-0.5">{c.org}</p>
+                  <p className="text-[15px] text-blueprint-steel mt-0.5">{c.org}</p>
                   {c.detail && (
                     <p className="text-xs text-blueprint-graphite/80 mt-2 leading-relaxed">
                       {c.detail}

@@ -5,7 +5,7 @@ export default function RulerStrip() {
       className="h-3 w-full"
       style={{
         backgroundImage:
-          "repeating-linear-gradient(90deg, #7C8791 0px, #7C8791 1px, transparent 1px, transparent 8px)",
+          "repeating-linear-gradient(90deg, rgb(var(--c-steel)) 0px, rgb(var(--c-steel)) 1px, transparent 1px, transparent 8px)",
         backgroundPosition: "0 100%",
         backgroundSize: "8px 60%",
         backgroundRepeat: "repeat-x",

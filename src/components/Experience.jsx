@@ -1,6 +1,5 @@
 import Sheet from "./Sheet.jsx";
 import Reveal from "./Reveal.jsx";
-import CertificatePreview from "./CertificatePreview.jsx";
 import { SurveyPin } from "./Icons.jsx";
 
 const roles = [
@@ -8,7 +7,6 @@ const roles = [
     title: "Teaching Assistant",
     org: "Khwopa Engineering College",
     place: "Madhyapur Thimi, Bhaktapur",
-    img: "/certificates/teaching-assistant.jpg",
     period: "Aug 2025 – May 2026",
     points: [
       "Facilitated engaging learning experiences for diverse student groups.",
@@ -21,7 +19,6 @@ const roles = [
     title: "Civil Engineering Intern",
     org: "Road Division Office",
     place: "Bhaktapur",
-    img: "/certificates/internship.jpg",
     period: "Mar 2025 – May 2025",
     points: [
       "Gained hands-on experience in construction site management.",
@@ -48,43 +45,41 @@ const CornerTicks = () =>
     />
   ));
 
-export default function Experience() {
+export default function Experience({ className = "" }) {
   return (
-    <Sheet title="Experience" id="experience">
+    <Sheet title="Experience" id="experience" className={className}>
       <div className="space-y-12">
         {roles.map((r, i) => (
-          <Reveal key={r.title} delay={i * 120} className={`relative ${r.img ? "hover:z-50 focus-within:z-50" : ""}`}>
-            <CertificatePreview img={r.img} alt={`${r.title} certificate`} label={r.img ? "Certificate preview" : ""}>
-            <div className="relative border border-blueprint-hairline bg-blueprint-panel hover:border-blueprint-line/50 transition-all duration-300 hover:scale-[1.02]">
+          <Reveal key={r.title} delay={i * 120} className="relative">
+            <div className="surface relative transition-transform duration-300 hover:border-blueprint-line/50 hover:scale-[1.02]">
               <CornerTicks />
               <div className="flex flex-wrap items-start justify-between gap-3 px-5 sm:px-6 py-4 border-b border-blueprint-hairline">
                 <div className="flex items-start gap-3">
                   <SurveyPin className="w-7 h-7 mt-0.5 text-flag shrink-0" />
-                <div>
-                  <h3 className="font-display font-semibold text-lg text-blueprint-ink">
-                    {r.title}
-                  </h3>
-                  <p className="text-sm text-blueprint-graphite">
-                    {r.org}, {r.place}
-                  </p>
+                  <div>
+                    <h3 className="font-display font-semibold text-lg text-blueprint-ink">
+                      {r.title}
+                    </h3>
+                    <p className="text-[15px] text-blueprint-graphite">
+                      {r.org}, {r.place}
+                    </p>
+                  </div>
                 </div>
+                <span className="font-mono text-[11px] text-blueprint-ink bg-blueprint-paper border border-blueprint-hairline px-2 py-1 whitespace-nowrap">
+                  {r.period}
+                </span>
               </div>
-              <span className="font-mono text-[11px] text-blueprint-ink bg-blueprint-paper border border-blueprint-hairline px-2 py-1 whitespace-nowrap">
-                {r.period}
-              </span>
-            </div>
-            <ul className="px-5 sm:px-6 py-4 space-y-2.5">
-              {r.points.map((p) => (
-                <li
-                  key={p}
-                  className="text-sm text-blueprint-graphite pl-4 relative before:content-[''] before:absolute before:left-0 before:top-2 before:w-1.5 before:h-px before:bg-blueprint-line"
-                >
-                  {p}
-                </li>
-              ))}
+              <ul className="px-5 sm:px-6 py-4 space-y-2.5">
+                {r.points.map((p) => (
+                  <li
+                    key={p}
+                    className="text-[17px] leading-[1.7] text-blueprint-graphite pl-4 relative before:content-[''] before:absolute before:left-0 before:top-2 before:w-1.5 before:h-px before:bg-blueprint-line"
+                  >
+                    {p}
+                  </li>
+                ))}
               </ul>
             </div>
-            </CertificatePreview>
           </Reveal>
         ))}
       </div>

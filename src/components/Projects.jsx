@@ -52,7 +52,7 @@ const visibleTools = (project) => (project.tools ?? []).filter(hasValue);
 
 function Badge({ label, tone }) {
   const toneClass =
-    tone === "navy" ? "bg-blueprint-ink text-white" : "bg-flag text-white";
+    tone === "navy" ? "bg-blueprint-ink text-white" : "bg-flag-dark text-white";
 
   return (
     <span
@@ -78,11 +78,11 @@ function TitleBlockCell({ label, value }) {
 
 export default function Projects() {
   return (
-    <Sheet title="Projects" kicker="Selected work" id="projects" className="bg-grid-paper bg-grid">
+    <Sheet title="Projects" kicker="Selected work" id="projects" className="bg-blueprint-paper bg-grid-paper bg-grid">
       <div className="grid gap-6 sm:grid-cols-2">
         {projects.map((project, i) => (
           <Reveal key={project.title} delay={(i % 2) * 100}>
-            <article className="group flex h-full flex-col border border-blueprint-hairline border-b-[3px] border-b-blueprint-ink bg-blueprint-panel transition-all duration-300 hover:-translate-y-0.5 hover:border-b-flag hover:shadow-[4px_4px_0_0_rgba(22,50,79,0.12)]">
+            <article className="surface group flex h-full flex-col border-b-[3px] border-b-blueprint-ink transition-all duration-300 hover:-translate-y-0.5 hover:border-b-flag hover:shadow-draft">
               <div className="flex-1 p-6">
                 {project.badges?.length > 0 && (
                   <div className="mb-3 flex flex-wrap gap-2">
@@ -101,8 +101,8 @@ export default function Projects() {
                   </h3>
                   <span className="mt-1 h-[3px] w-6 shrink-0 bg-flag transition-all duration-300 group-hover:w-10" />
                 </div>
-                <p className="mt-1 text-sm text-blueprint-graphite">{project.org}</p>
-                <p className="mt-3 text-sm leading-relaxed text-blueprint-graphite/80">
+                <p className="mt-1 text-[15px] text-blueprint-graphite">{project.org}</p>
+                <p className="mt-3 text-[17px] leading-[1.7] text-blueprint-graphite">
                   {project.summary}
                 </p>
                 {/* Tools row is omitted until the project has real tools */}

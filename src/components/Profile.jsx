@@ -11,11 +11,11 @@ const details = [
   ["Languages", "Nepali, English, Newari, Basic Hindi"],
 ];
 
-export default function Profile() {
+export default function Profile({ className = "" }) {
   return (
-    <Sheet title="Profile" id="profile">
-      <Reveal className="max-w-3xl border-l-4 border-flag/60 pl-6 sm:pl-8">
-        <p className="mt-4 text-base sm:text-lg leading-relaxed text-blueprint-graphite/90">
+    <Sheet title="Profile" id="profile" className={className}>
+      <Reveal className="measure border-l-4 border-flag pl-6 sm:pl-8">
+        <p className="text-[17px] leading-[1.7] text-blueprint-graphite">
        I am a Civil Engineering graduate and NEC-registered engineer with a strong foundation in infrastructure engineering, technical design, and surveying. My academic and practical experience spans hydropower project planning, bridge construction, and civil engineering fieldwork. Proficient in AutoCAD, Civil 3D, and other engineering tools, I am interested in applying technical knowledge to practical engineering challenges while continuously developing my skills in design, analysis, and project delivery.
         </p>
       </Reveal>
@@ -25,11 +25,9 @@ export default function Profile() {
           <Reveal
             key={label}
             delay={i * 80}
-            className="group border-t border-blueprint-hairline pt-4 transition-colors duration-300 hover:border-blueprint-line/50"
+            className="group border-t border-blueprint-hairline pt-4 transition-colors duration-300 hover:border-blueprint-line/60"
           >
-            <dt className="font-mono text-[10px] uppercase tracking-[0.2em] text-blueprint-steel transition-colors duration-300 group-hover:text-flag">
-              {label}
-            </dt>
+            <dt className="label">{label}</dt>
             <dd className={`mt-1.5 text-blueprint-graphite inline-block origin-left transition-transform duration-300 group-hover:scale-105 ${label === "Name" ? "font-name text-lg text-blueprint-ink" : ""}`}>
               {value}
             </dd>

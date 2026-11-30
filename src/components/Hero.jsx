@@ -12,7 +12,7 @@ export default function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-0 overflow-hidden"
       >
-        <div className="animate-hatch-drift absolute -inset-x-1/4 inset-y-0 bg-[repeating-linear-gradient(135deg,rgba(22,50,79,0.05)_0px,rgba(22,50,79,0.05)_1px,transparent_1px,transparent_12px)]" />
+        <div className="animate-hatch-drift absolute -inset-x-1/4 inset-y-0 bg-[repeating-linear-gradient(135deg,rgb(var(--c-ink)_/_0.05)_0px,rgb(var(--c-ink)_/_0.05)_1px,transparent_1px,transparent_12px)]" />
         <div className="animate-sweep absolute inset-y-0 -left-1/3 w-2/3 bg-gradient-to-r from-transparent via-flag/[0.045] to-transparent" />
         <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-blueprint-line/25 to-transparent" />
 
@@ -87,7 +87,7 @@ export default function Hero() {
         </svg>
       </div>
 
-      <div className="relative z-10 mx-auto max-w-5xl px-6 pb-16 pt-4 sm:px-10 sm:pb-24 sm:pt-8">
+      <div className="shell relative z-10 pb-16 pt-4 sm:pb-24 sm:pt-8">
         <div className="mt-6 grid grid-cols-1 items-stretch gap-0 md:grid-cols-[minmax(0,1fr)_auto] md:gap-6">
           <div className="relative min-w-0 contents md:order-2 md:flex md:flex-col">
             <div
@@ -145,17 +145,17 @@ export default function Hero() {
               <div className="absolute inset-y-0 left-0 h-px bg-flag animate-drawline" />
             </div>
 
-            <p className="order-3 mt-6 max-w-xl text-lg text-blueprint-graphite opacity-0 animate-fadein md:order-none">
+            <p className="measure order-3 mt-6 text-[17px] leading-[1.7] text-blueprint-graphite opacity-0 animate-fadein md:order-none">
               Motivated civil engineering graduate with hands-on academic and field experience, eager to apply theoretical knowledge to practical construction projects and site development.
             </p>
 
-            <div className="order-4 mt-auto flex flex-wrap gap-4 pt-8 opacity-0 animate-fadein md:order-none">
+            <div className="order-4 mt-auto flex flex-wrap items-center gap-3 pt-8 opacity-0 animate-fadein md:order-none">
               <a
                 href="RESUME_NIRJALA%20PRAJAPATI.pdf"
                 download
-                className="inline-flex items-center gap-2 bg-blueprint-ink text-white px-6 py-3 text-sm font-medium hover:bg-flag transition-all duration-300 hover:scale-[1.05] shadow-[4px_4px_0_0_rgba(22,50,79,0.18)]"
+                className="btn-primary"
               >
-                Resume
+                Download CV
                 <svg
                   viewBox="0 0 24 24"
                   className="w-4 h-4"
@@ -172,16 +172,17 @@ export default function Hero() {
               <a
                 href="mailto:prajapatinirjala648@gmail.com"
                 aria-label="Email Nirjala Prajapati"
-                className="inline-flex items-center justify-center w-12 h-12 border border-blueprint-ink text-blueprint-ink hover:border-flag hover:text-flag transition-all duration-300 hover:scale-[1.1]"
+                className="btn-secondary"
               >
-                <Mail className="w-5 h-5" />
+                <Mail className="w-4 h-4" />
+                Contact me
               </a>
               <a
                 href="https://www.linkedin.com/in/nirjala-prajapati-712641349/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Nirjala Prajapati on LinkedIn"
-                className="inline-flex items-center justify-center w-12 h-12 border border-blueprint-ink text-blueprint-ink hover:border-flag hover:text-flag transition-all duration-300 hover:scale-[1.1]"
+                className="inline-flex items-center justify-center w-12 h-12 border border-blueprint-ink text-blueprint-ink transition-all duration-300 hover:border-flag hover:text-flag hover:scale-[1.1]"
               >
                 <LinkedIn className="w-5 h-5" />
               </a>
@@ -252,14 +253,14 @@ export default function Hero() {
               </svg>
 
               <div className="animate-build -m-4 p-4">
-                <div className="group relative z-10 aspect-[3/4] -rotate-[1.5deg] border border-blueprint-line/60 bg-blueprint-panel p-2 shadow-[10px_10px_0_0_#16324F] transition-[transform,box-shadow] duration-300 hover:rotate-0 hover:scale-[1.03] hover:shadow-[14px_14px_0_0_#16324F] hover:ring-2 hover:ring-[#F6DE8A]/80">
+                <div className="group relative z-10 aspect-[3/4] -rotate-[1.5deg] border border-blueprint-line/60 bg-blueprint-panel p-2 shadow-draft transition-[transform,box-shadow] duration-300 hover:rotate-0 hover:scale-[1.03] hover:shadow-draft-hover hover:ring-2 hover:ring-blueprint-highlight/80">
                   <div className="relative h-full w-full overflow-hidden border border-blueprint-ink/20">
                     <img
                       src="niru.jpg"
                       alt="Portrait of Nirjala Prajapati"
                       className="absolute inset-0 h-full w-full object-cover object-top transition-[filter] duration-500 group-hover:brightness-110 group-hover:saturate-110"
                     />
-                    <div className="pointer-events-none absolute inset-0 bg-[#F6DE8A] opacity-0 mix-blend-soft-light transition-opacity duration-500 group-hover:opacity-30" />
+                    <div className="pointer-events-none absolute inset-0 bg-blueprint-highlight opacity-0 mix-blend-soft-light transition-opacity duration-500 group-hover:opacity-30" />
 
                     <div className="pointer-events-none absolute inset-y-0 left-0 w-4 border-r border-blueprint-line/40 bg-blueprint-paper/80 transition-opacity duration-500 group-hover:opacity-0">
                       {[18, 38, 58, 78].map((top) => (
@@ -284,7 +285,7 @@ export default function Hero() {
                       />
                     </svg>
 
-                    <span className="absolute right-2 top-2 bg-flag px-1.5 py-0.5 font-mono text-[8px] font-bold tracking-[0.18em] text-white">
+                    <span className="absolute right-2 top-2 bg-flag-dark px-1.5 py-0.5 font-mono text-[8px] font-bold tracking-[0.18em] text-white">
                       PL. 01
                     </span>
                     <span className="absolute bottom-2 right-2 font-mono text-[8px] tracking-[0.18em] text-blueprint-ink/70">
@@ -305,7 +306,7 @@ export default function Hero() {
               <span className="h-px w-6 bg-blueprint-line/50" />
             </div>
 
-            <span className="absolute -right-2 -top-2 rotate-[12deg] border-2 border-flag/60 px-2 py-0.5 font-mono text-[9px] font-bold tracking-[0.15em] text-flag/80 shadow-sm z-30">
+            <span className="absolute -right-2 -top-2 rotate-[12deg] border-2 border-flag/60 px-2 py-0.5 font-mono text-[9px] font-bold tracking-[0.15em] text-flag-dark shadow-sm z-30">
               APPROVED
             </span>
           </div>
