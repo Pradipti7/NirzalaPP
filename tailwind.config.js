@@ -83,6 +83,10 @@ export default {
           "0%": { transform: "rotate(0deg)" },
           "100%": { transform: "rotate(-7deg)" },
         },
+        modalIn: {
+          "0%": { opacity: "0", transform: "scale(0.96) translateY(10px)" },
+          "100%": { opacity: "1", transform: "scale(1) translateY(0)" },
+        },
       },
       animation: {
         drawline: "drawline 1.1s cubic-bezier(0.65,0,0.35,1) 0.15s forwards",
@@ -98,6 +102,7 @@ export default {
         "rotate-a": "rotateA 68s ease-in-out infinite alternate",
         "rotate-b": "rotateB 79s ease-in-out infinite alternate",
         "rotate-c": "rotateA 89s ease-in-out infinite alternate-reverse",
+        "modal-in": "modalIn 0.3s cubic-bezier(0.65,0,0.35,1) both",
       },
     },
   },

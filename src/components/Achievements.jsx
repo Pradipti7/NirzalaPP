@@ -7,10 +7,12 @@ const achievements = [
   {
     title: "Geotechnical Model Competition 2024",
     org: "Nepal Geotechnical Society",
+    img: "/certificates/geomandu.jpg",
   },
   {
     title: "Civil Engineering Model Competition 2024",
     org: "Khwopa Engineering College",
+    img: "/certificates/paper-bridge.jpg",
   },
   {
     title: "STEAM Material Design Competition",

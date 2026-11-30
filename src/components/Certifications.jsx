@@ -26,10 +26,12 @@ const certs = [
   {
     title: "Design and Estimation of Road using SW Road V2",
     org: "Nepal Engineering Academy and Consult Pvt. Ltd.",
+    img: "/certificates/design-estimation.jpg",
   },
   {
     title: "SWAT Based Hydrological Modeling in GIS using Manual & SWAT CUP Approach",
-    org: "PNe Door Solution Pvt. Ltd.",
+    org: "One Door Solution (P) Ltd.",
+    img: "/certificates/swat.jpg",
   },
 ];
 
