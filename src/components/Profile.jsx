@@ -30,7 +30,7 @@ export default function Profile() {
             <dt className="font-mono text-[10px] uppercase tracking-[0.2em] text-blueprint-steel transition-colors duration-300 group-hover:text-flag">
               {label}
             </dt>
-            <dd className="mt-1.5 text-blueprint-graphite inline-block origin-left transition-transform duration-300 group-hover:scale-105">
+            <dd className={`mt-1.5 text-blueprint-graphite inline-block origin-left transition-transform duration-300 group-hover:scale-105 ${label === "Name" ? "font-name text-lg text-blueprint-ink" : ""}`}>
               {value}
             </dd>
           </Reveal>

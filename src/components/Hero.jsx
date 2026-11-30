@@ -119,16 +119,21 @@ export default function Hero() {
               </span>
             </div>
 
-            <h1 className="order-1 font-display font-semibold text-blueprint-ink tracking-tight leading-[0.92] text-6xl sm:text-8xl text-balance md:order-none">
-              <span className="block text-2xl sm:text-4xl font-medium text-blueprint-steel tracking-normal leading-none opacity-0 [animation:fadeup_0.5s_ease-out_0.1s_forwards]">
+            <h1 className="order-1 text-blueprint-ink text-6xl sm:text-8xl md:order-none">
+              <span className="block text-2xl font-medium leading-none text-blueprint-steel tracking-normal opacity-0 [animation:fadeup_0.5s_ease-out_0.1s_forwards] sm:text-4xl">
                 I am
               </span>
-              <span className="mt-1 block opacity-0 [animation:fadeup_0.6s_ease-out_0.25s_forwards] sm:mt-2">
-                <span className="block origin-left transition-transform duration-300 hover:scale-[1.02]">
-                  Nirjala
-                  <br />
-                  Prajapati
-                </span>
+              <span
+                className="-mx-3 mt-2 block animate-ink-write px-3 font-hand font-semibold leading-[0.95]"
+                style={{ animationDelay: "0.5s" }}
+              >
+                Nirjala
+              </span>
+              <span
+                className="-mx-3 block translate-x-4 animate-ink-write px-3 font-hand font-semibold leading-[0.95] sm:translate-x-8"
+                style={{ animationDelay: "0.9s" }}
+              >
+                Prajapati
               </span>
             </h1>
 

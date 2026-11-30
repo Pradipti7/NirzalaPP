@@ -22,6 +22,8 @@ export default {
         display: ["Space Grotesk", "system-ui", "sans-serif"],
         body: ["IBM Plex Sans", "system-ui", "sans-serif"],
         mono: ["IBM Plex Mono", "ui-monospace", "monospace"],
+        name: ["Playfair Display", "Georgia", "serif"],
+        hand: ["Dancing Script", "cursive"],
       },
       backgroundImage: {
         "grid-paper":
@@ -87,6 +89,10 @@ export default {
           "0%": { opacity: "0", transform: "scale(0.96) translateY(10px)" },
           "100%": { opacity: "1", transform: "scale(1) translateY(0)" },
         },
+        inkWrite: {
+          "0%": { opacity: "0", clipPath: "inset(-30% 100% -30% -15%)" },
+          "100%": { opacity: "1", clipPath: "inset(-30% -15% -30% -15%)" },
+        },
       },
       animation: {
         drawline: "drawline 1.1s cubic-bezier(0.65,0,0.35,1) 0.15s forwards",
@@ -103,6 +109,7 @@ export default {
         "rotate-b": "rotateB 79s ease-in-out infinite alternate",
         "rotate-c": "rotateA 89s ease-in-out infinite alternate-reverse",
         "modal-in": "modalIn 0.3s cubic-bezier(0.65,0,0.35,1) both",
+        "ink-write": "inkWrite 1.1s cubic-bezier(0.65,0,0.35,1) both",
       },
     },
   },
