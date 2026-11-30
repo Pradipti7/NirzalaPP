@@ -7,7 +7,7 @@ const details = [
   ["Education", "Bachelor in Civil Engineering"],
   ["University", "Purbanchal University"],
   ["College", "Khwopa Engineering College"],
-  ["Location", "Mahalaxmi, Lalitpur"],
+  ["Location", "Madhyapur Thimi, Bhaktapur"],
   ["Languages", "Nepali, English, Newari, Basic Hindi"],
 ];
 

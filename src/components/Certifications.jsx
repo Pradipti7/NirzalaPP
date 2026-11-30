@@ -36,8 +36,7 @@ const certs = [
   {
     title: "4th ICEE-PDRP 2026",
     org: "Earthquake Engineering & Post Disaster Reconstruction Planning",
-    detail:
-      "Conference participation covering earthquake engineering and post-disaster reconstruction planning, with Nepal and international contexts.",
+    img: "/certificates/4th-icee-pdrp-2026.jpg",
   },
 ];
 
