@@ -7,7 +7,8 @@ const roles = [
   {
     title: "Teaching Assistant",
     org: "Khwopa Engineering College",
-    place: "Libali, Bhaktapur",
+    place: "Madhyapur Thimi, Bhaktapur",
+    img: "/certificates/teaching-assistant.jpg",
     period: "Aug 2025 – May 2026",
     points: [
       "Facilitated engaging learning experiences for diverse student groups.",

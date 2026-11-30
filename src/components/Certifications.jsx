@@ -33,6 +33,12 @@ const certs = [
     org: "One Door Solution (P) Ltd.",
     img: "/certificates/swat.jpg",
   },
+  {
+    title: "4th ICEE-PDRP 2026",
+    org: "Earthquake Engineering & Post Disaster Reconstruction Planning",
+    detail:
+      "Conference participation covering earthquake engineering and post-disaster reconstruction planning, with Nepal and international contexts.",
+  },
 ];
 
 export default function Certifications() {
@@ -53,6 +59,11 @@ export default function Certifications() {
                     {c.title}
                   </h3>
                   <p className="text-sm text-blueprint-steel mt-0.5">{c.org}</p>
+                  {c.detail && (
+                    <p className="text-xs text-blueprint-graphite/80 mt-2 leading-relaxed">
+                      {c.detail}
+                    </p>
+                  )}
                 </div>
               </div>
             </CertificatePreview>

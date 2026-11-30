@@ -11,7 +11,7 @@ const groups = [
   {
     label: "Survey & site data",
     icon: DraftingTool,
-    items: ["Arc GIS (basic)", "SW DTM", "SW Road"],
+    items: ["Arc GIS", "SW DTM", "SW Road"],
   },
   {
     label: "Reporting",

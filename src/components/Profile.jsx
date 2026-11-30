@@ -5,9 +5,10 @@ const details = [
   ["Name", "Nirjala Prajapati"],
   ["Email", "prajapatinirjala648@gmail.com"],
   ["Education", "Bachelor in Civil Engineering"],
-  ["University", "Khwopa Engineering College"],
+  ["University", "Purbanchal University"],
+  ["College", "Khwopa Engineering College"],
   ["Location", "Mahalaxmi, Lalitpur"],
-  ["Languages", "Nepali, English"],
+  ["Languages", "Nepali, English, Newari, Basic Hindi"],
 ];
 
 export default function Profile() {

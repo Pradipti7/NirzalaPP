@@ -5,6 +5,7 @@ const education = [
   {
     degree: "Bachelor in Civil Engineering",
     school: "Khwopa Engineering College",
+    university: "Purbanchal University",
     period: "2020 – 2025",
     detail: "CGPA 3.61 / 4.0",
   },
@@ -34,6 +35,9 @@ export default function Education() {
                 </span>
               </div>
               <p className="text-blueprint-graphite mt-1">{e.school}</p>
+              {e.university && (
+                <p className="text-sm text-blueprint-steel mt-0.5">{e.university}</p>
+              )}
               <p className="font-mono text-sm text-blueprint-line mt-1">
                 {e.detail}
               </p>
